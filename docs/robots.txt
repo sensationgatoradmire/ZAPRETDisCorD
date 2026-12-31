@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sensationgatoradmire.github.io/ZAPRETDisCorD/sitemap.xml
